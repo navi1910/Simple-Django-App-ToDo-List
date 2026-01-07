@@ -85,10 +85,10 @@ ProjectDir/
 
 ### 1. Activate Virtual Environment (`django_venv`)
 
-**PowerShell**:
+**CMD**:
 
 ```powershell
-& "c:\Users\FQ467WA\OneDrive - EY\Documents\Learning\Django\django_venv\Scripts\Activate.ps1"
+django_venv\Scripts\Activate
 ```
 
 **CMD**:
