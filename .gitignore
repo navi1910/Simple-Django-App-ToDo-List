@@ -1,0 +1,92 @@
+# ===============================
+# Django Project .gitignore
+# ===============================
+
+# ===============================
+# Ignore environment variable files
+# ==============================
+.dotenv
+
+# ===============================
+# Python Virtual Environments
+# ===============================
+venv/
+.venv/
+env/
+django_venv/
+
+# ===============================
+# Python Bytecode
+# ===============================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ===============================
+# Django Stuff
+# ===============================
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+
+# ===============================
+# Environment Variables
+# ===============================
+.env
+.env.*
+!.env.example
+
+# ===============================
+# Static files (collectstatic)
+# ===============================
+staticfiles/
+
+# ===============================
+# IDEs and Editors
+# ===============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===============================
+# OS Generated Files
+# ===============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===============================
+# Python Packaging
+# ===============================
+build/
+dist/
+*.egg-info/
+
+# ===============================
+# Jupyter
+# ===============================
+.ipynb_checkpoints/
+
+# ===============================
+# Test / Coverage
+# ===============================
+.coverage
+htmlcov/
+.pytest_cache/
+
+# ===============================
+# Logs
+# ===============================
+*.log
+
+# ===============================
+# Security
+# ===============================
+*.pem
+*.key
+*.crt
+secrets.json
+credentials.json
